@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "Apakah semua air sama?" (u-coral-stork-91-apakah-semua-air-sama-09b3382a) — jawab dalam SATU baris, paling jenaka dan tajam menang. Entry ini dibangun dengan skill brainstorming (angle dulu: kontras nasib air botol Rp50 ribu vs air kampung) dan make_fun_submission_preflight (stdlib-only, verifikasi lokal, kit check).
